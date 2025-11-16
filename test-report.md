@@ -1,0 +1,1 @@
+au cours de cette séance nous avons creer 4branches : feature pour ajouter une nouvelle fonctionnalite dans lequel on a creer le fichier app.md; la branche fix  branche pour corriger un bug qui etait la non enregistrement automatique des accès du personnel; une branche est pour evaluer et la branche developqui est la branche de developpement general
