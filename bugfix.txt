@@ -1,0 +1,1 @@
+le serveur n'arrive pas à enregistrer automatiquement les accès du personnel . Comme solution à ce bug on peut ajouter comme fonctionnalite au systeme  l'enregistrement automatique des accès du personnel 
